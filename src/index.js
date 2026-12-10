@@ -4,7 +4,7 @@ function renderPage(visits) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>troccaman - app</title>
+  <title>troccaman - hello from GitHub</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
